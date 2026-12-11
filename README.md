@@ -57,6 +57,7 @@ All items in the dataset shall have at least the following values.  Other values
 
 # Supported Data Formats
 Canonical CSVs in data/csv/, JSON views in data/json/
+gameitem JSON is available on a per-game level and combined ccgdata_gameitems.json (array) and ccgdata_gameitems.jsonl (newline-delimited) are also provided.
 
 Generated from authoring sheets in import/. See docs/authoring-sheet-grammar.md.
 
