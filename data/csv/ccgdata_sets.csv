@@ -1,5 +1,6 @@
 id,game_id,extant,name,set_slug,attributes,metadata,notes
 003f1a18-f55a-4859-9a05-5daec0312a23,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Secret Wars,secret-wars,{},{},{}
+005ce187-ba9d-44cc-9a08-1ec5a0055ede,357c5598-f329-4e9b-81a2-f8eb87ce41e3,true,Arkham Edition,arkham-edition,{},{},{}
 00ef85b6-71f7-437f-9493-40467945152f,b9716c0c-8c94-4fee-aa69-370dc3c3b7b8,true,Mouth of Hell,mouth-of-hell,"{""publishers"":[""Wizards of the Coast""],""release_month"":6,""release_year"":1999}","{""expected_item_count"":181}",{}
 00fcf8af-4487-4d6f-a007-2b43b06746de,76a7f627-f2f9-47b4-9c9e-81d786ffad8d,true,The Lidless Eye,the-lidless-eye,"{""publishers"":[""Iron Crown Enterprises""],""release_month"":5,""release_year"":1997}","{""expected_item_count"":417}",{}
 01706227-04df-4c0b-90e6-9380754afeed,0547050d-132c-46cd-981e-5e159dfdcf2d,true,Trial Deck Vol. 4: Reaper's Gift,trial-deck-vol-4-reapers-gift,{},{},"{""name"":""https://dragoborne.fandom.com/wiki/List_of_Dragoborne_Trial_Decks""}"
@@ -25,9 +26,12 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 0907fb60-4962-4ce6-afc4-0115ab02ce98,b3cbaa29-164d-4de5-9b2c-9dc19c534b11,true,Deep Space Nine,deep-space-nine,{},{},{}
 092c502f-9bb0-433d-816b-70d5c3290b82,09a1f885-dd2a-46d9-a94f-696d8933a11f,true,Set #5:Artifacts,set-#5artifacts,"{""release_month"":5,""release_year"":1995}",{},"{""name"":""Scrye Collectible Card Game Checklist & Price Guide First Edition""}"
 0952b753-1112-4a31-9d90-6084e4dd37cd,b9716c0c-8c94-4fee-aa69-370dc3c3b7b8,true,Episode 7,episode-7,"{""publishers"":[""Wizards of the Coast""],""release_month"":9,""release_year"":1998}","{""expected_item_count"":52}",{}
+09706355-8600-4204-a286-339b7e921e84,f26003c6-8779-4f08-aae7-3438781f24fd,true,Secrets of Arkham,secrets-of-arkham,{},{},{}
 09b04d5c-4964-456d-93e6-c5cf44a2286a,c1604dc7-58da-4a90-b009-17c6e44017c2,true,Summer Slam,summer-slam,{},{},{}
 09f3e1bb-0293-4321-a1f3-9ce53fb670c2,4a597814-2f03-47fc-8957-65cdb3b1d1d7,true,Obsidian Edition,obsidian-edition,"{""publishers"":[""Five Rings Publishing""],""release_month"":6,""release_year"":1997}","{""expected_item_count"":310}",{}
+0a3f4e94-fbaf-4c5a-af48-b38b5127f278,357c5598-f329-4e9b-81a2-f8eb87ce41e3,true,Masks of Nyarlathotep,masks-of-nyarlathotep,{},{},{}
 0b26ac44-cad9-47d1-ab55-841b7ba081af,ddd28a06-d746-4538-a677-12ecad445c8f,true,Limited,limited,"{""publishers"":[""Heartbreaker Hobbies"",""Target Games AB""],""release_month"":1,""release_year"":1995}","{""expected_item_count"":334}",{}
+0c08fb5a-5e16-4bf5-b67f-04c5ed0fa47d,f26003c6-8779-4f08-aae7-3438781f24fd,true,Ancient Relics,ancient-relics,{},{},{}
 0c715d5a-63ae-4042-90af-703435b89d91,c4596b0f-473d-4fc3-a9ff-ddd719f94726,true,Gridiron,gridiron,"{""publishers"":[""Precedence"",""Upper Deck""],""release_month"":8,""release_year"":1995}","{""expected_item_count"":307}",{}
 0d1c0ff5-9366-4432-b0ed-7ecf8b8bbcb0,ddd28a06-d746-4538-a677-12ecad445c8f,true,Golgotha,golgotha,"{""publishers"":[""Heartbreaker Hobbies"",""Target Games AB""],""release_month"":4,""release_year"":1996}","{""expected_item_count"":80}",{}
 0dd27d7c-1692-447a-9487-a5c8d2e334d4,927f8ee3-f3d7-4236-9003-a85b5c0038fa,true,Crystal Islands,crystal-islands,"{""released"":false}",{},{}
@@ -134,6 +138,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 2a47802a-1b4c-4841-a917-9a30a8e17e0d,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Justice Campaign Box,justice-campaign-box,{},{},{}
 2a48eeeb-7b92-4459-8c56-84fa8bd75c2b,bbcdc8c0-7385-4b2e-968c-9d034e65a94b,true,New Aeon,new-aeon,"{""publishers"":[""Chaosium""],""release_month"":11,""release_year"":1997}","{""expected_item_count"":205}",{}
 2a5a0997-d297-4a4e-be5e-e8c7146e510f,431688b2-9751-4d84-8a04-98318044ba92,true,Martial Law,martial-law,"{""publishers"":[""Renegade Game Studios""],""release_year"":2024,""released"":true}",{},{}
+2a6b10b0-561f-4a3a-a1cd-5710fb7681af,f26003c6-8779-4f08-aae7-3438781f24fd,true,Other,other,{},{},{}
 2ab4fe58-6c3f-4164-b553-7ec7071fda31,1c2b43e4-2b30-461b-aeb9-107c8c272d27,true,AB Cloud of Witnesses,ab-cloud-of-witnesses,{},{},{}
 2ae76714-6ce7-487d-8b55-5db34c1a36ce,76a7f627-f2f9-47b4-9c9e-81d786ffad8d,true,Other,other,"{""publishers"":[""Iron Crown Enterprises""]}","{""expected_item_count"":13}",{}
 2af6fa39-a0a6-4e2c-afa5-b224a5b15240,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Avengers vs X-Men Month Five OP,avengers-vs-x-men-month-five-op,{},{},{}
@@ -179,6 +184,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 338d16f9-3a17-4fdd-8177-fad136adccd4,f22bd713-2989-4642-b772-697ef12168e2,true,Promos: Other Promos,promos-other-promos,{},{},{}
 338fa086-121b-48d8-8676-32df233373cc,3665e79c-f379-4b3f-9157-9bdb6db5ba10,true,MLB Showdown 2000,mlb-showdown-2000,"{""publishers"":[""Wizards of the Coast""],""release_month"":4,""release_year"":2000}","{""expected_item_count"":512}",{}
 339a1afe-5019-47bc-adb6-732dcef77895,b6af15d3-0e29-400f-8435-9364930fd356,true,Nightmare at Noon,nightmare-at-noon,{},{},{}
+33ae30fc-e888-4ecd-ba6f-f4e423811902,f26003c6-8779-4f08-aae7-3438781f24fd,true,The Thousand Young,the-thousand-young,{},{},{}
 341a0efe-76f0-4163-979e-471b367dd937,ddd28a06-d746-4538-a677-12ecad445c8f,true,Inquisition,inquisition,"{""publishers"":[""Heartbreaker Hobbies"",""Target Games AB""],""release_month"":5,""release_year"":1995}","{""expected_item_count"":175}",{}
 34d8f6a9-f855-4d5c-8a58-89a03a551bdf,4a597814-2f03-47fc-8957-65cdb3b1d1d7,true,Shadowlands,shadowlands,"{""publishers"":[""Alderac Entertainment Group""],""release_month"":4,""release_year"":1996}","{""expected_item_count"":156}",{}
 350b308c-39cf-4c43-ad39-4262061517c8,3b04c4a1-7b08-4231-8ac5-d9d399953ed8,true,Empire Builders,empire-builders,{},{},{}
@@ -261,6 +267,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 4d94431e-ca6d-4a45-afe2-35c8ca3af3a8,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,Up and Over,up-and-over,"{""publishers"":[""Renegade Game Studios""],""release_day"":16,""release_month"":10,""release_year"":2014,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
 4d9a3c23-f1a1-48cb-b55e-011d1c44edae,2e3db55d-0824-44dd-a3f0-8d5288175dd8,true,Year of the Dragon,year-of-the-dragon,"{""publishers"":[""Daedalus""],""release_month"":8,""release_year"":2000}","{""expected_item_count"":110}","{""name"":""Scrye Collectible Card Game Checklist & Price Guide First Edition""}"
 4e16e779-ca8f-4f98-a5dd-5b2c3fbeffd7,2ed4b324-37dd-4aff-aef9-a5c2afa0fb6c,true,Flork x MetaZoo,flork-x-metazoo,"{""release_month"":8,""release_year"":2022}",{},"{""name"":""metazoo.fandom.com""}"
+4e3f74f0-18f7-4986-a3c0-5d2e5dd62cae,357c5598-f329-4e9b-81a2-f8eb87ce41e3,true,Forgotten Cities,forgotten-cities,{},{},{}
 4ebaedfe-7d90-428b-aa1b-38f288910ccf,b6af15d3-0e29-400f-8435-9364930fd356,true,Double Dealin',double-dealin,{},{},{}
 4eda9770-6364-49b5-aa05-42ab0fcb3e60,f0b4caae-7e95-4c6c-bcaf-1095ece03470,true,Thunder at Twilight 1,thunder-at-twilight-1,"{""publishers"":[""Wizards of the Coast"",""Last Unicorn Games""],""release_month"":8,""release_year"":1998}","{""expected_item_count"":61}",{}
 4f972661-519a-4b33-87a1-a3830abb927a,285abe24-f651-4917-a315-93938d9781e6,true,Set 1,set-1,"{""publishers"":[""Pioneer Entertainment""],""release_month"":1,""release_year"":1997}","{""expected_item_count"":220}","{""expected_item_count"":""Scrye Collectible Card Game Checklist & Price Guide 1st Edition"",""name"":""Scrye Collectible Card Game Checklist & Price Guide 1st Edition"",""release_date"":""Scrye Collectible Card Game Checklist & Price Guide 1st Edition""}"
@@ -281,6 +288,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 54c080f3-5251-48bc-b695-0ca0f038c64e,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Orks - WAAAGH! Team Pack,orks---waaagh!-team-pack,{},{},{}
 54c0ed2a-701d-4894-b3b9-84fa771d9488,d81e88bf-efb1-4b7f-817a-2ad44a7affaf,true,Mandible,mandible,"{""publishers"":[""Kris Silver""],""release_year"":1996}","{""expected_item_count"":305}",{}
 54d7a11b-76d9-4395-a17b-7126f6296a92,584f93cb-b779-4c34-a177-0f03db066512,true,LGS - Series 0,lgs---series-0,{},{},"{""name"":""Sourced from official card database at https://www.shardbugstcg.com/card-database""}"
+54fc30e6-a1c7-498c-952b-f7fcc499ad61,357c5598-f329-4e9b-81a2-f8eb87ce41e3,true,Eldritch Edition,eldritch-edition,{},{},{}
 5510190f-535a-45cf-89a5-e910b2a7d475,4bf03ca8-b30f-4c5c-802f-265af7fd3299,true,XXXenophile,xxxenophile,"{""publishers"":[""Slag-Blah Entertainment""],""release_month"":7,""release_year"":1996}",{},"{""expected_item_count"":""Scrye Collectible Card Game Checklist and Prices First Edition"",""name"":""Scrye Collectible Card Game Checklist and Prices First Edition"",""release_date"":""Scrye Collectible Card Game Checklist and Prices First Edition""}"
 55217517-2728-42c0-833c-aa0ad14dcbdd,b43e446d-9cf1-45ff-896f-cd8b8586fe18,true,Awakenings,awakenings,"{""publishers"":[""Wizards of the Coast""],""release_month"":9,""release_year"":1998}","{""expected_item_count"":464}",{}
 55e5e414-53bc-4463-b413-4003b7c45acd,bbcdc8c0-7385-4b2e-968c-9d034e65a94b,true,Cthulu Rising,cthulu-rising,"{""publishers"":[""Chaosium""],""release_month"":4,""release_year"":1996}","{""expected_item_count"":67}",{}
@@ -289,6 +297,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 58403e7a-006b-45e1-96e0-fefc097f3741,187b7415-c8ee-43b1-8fed-1cf4b7fd4559,true,One-on-One Basketball,one-on-one-basketball,"{""publishers"":[""Wildstorm""],""release_month"":8,""release_year"":1996}","{""expected_item_count"":305}",{}
 587e25d1-0b67-40a6-90b9-8b7a47b38c48,1fb89b28-fb2f-4620-b352-23618d85e2bc,true,Halloween 2024,halloween-2024,{},{},"{""name"":""Present in official card database https://play.chroniclesofarcane.com/cards""}"
 58baad1c-678e-4baa-8149-e5a828d4d6a6,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,Double Time,double-time,"{""publishers"":[""Renegade Game Studios""],""release_day"":28,""release_month"":3,""release_year"":2014,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
+58c24225-7210-4fbb-a755-854301c487e7,8c21e445-b248-43e1-b388-94f7d8bbdd2a,true,Trails Trading Card Game,trails-trading-card-game,"{""publishers"":[""TCG co., Ltd.""],""release_day"":29,""release_month"":8,""release_year"":2025}","{""expected_item_count"":124}","{""expected_item_count"":""https://www.tcg-corp.net/trails-tcg-product-en/trails-tcg-en"",""name"":""https://www.tcg-corp.net/trails-tcg-product-en/trails-tcg-en"",""release_date"":""https://www.tcg-corp.net/trails-tcg-product-en/trails-tcg-en""}"
 59e45b7d-9c9f-40c4-a959-aeb78468147a,129c63a2-770d-4086-91c0-4f9254de1142,true,Premiere,premiere,"{""publishers"":[""Donruss"",""NXT Games""],""release_month"":10,""release_year"":1995}","{""expected_item_count"":336}","{""name"":""Scrye Collectible Card Game Checklist & Price Guide First Edition""}"
 59f7d87e-f53a-4224-884d-6f51da561e86,69df83c4-d2e5-4ab6-96cd-70f0d85092da,true,Best of WildStorms,best-of-wildstorms,"{""publishers"":[""WildStorm"",""Aegis Entertainment""],""release_month"":12,""release_year"":1997}","{""expected_item_count"":201}","{""expected_item_count"":""Scrye Collectible Card Game Checklist and Prices First Edition"",""name"":""Scrye Collectible Card Game Checklist and Prices First Edition"",""release_date"":""Scrye Collectible Card Game Checklist and Prices First Edition""}"
 5a131072-fcf6-411a-bae5-c68c54074208,89ae7afd-f66a-4879-8ed8-a48b7db75f5a,true,Dark Eden,dark-eden,"{""publishers"":[""Heartbreaker Hobbies"",""Target Games AB""],""release_month"":4,""release_year"":1997}","{""expected_item_count"":303}",{}
@@ -325,6 +334,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 6123c728-3454-43dd-93b0-deb6bf9254f8,b70c95dd-298e-4878-9eed-0eeb00ae4782,true,New Dawn,new-dawn,{},{},{}
 61296bb1-f8ec-4bd9-b7ac-71f68436c313,401633ed-404c-4812-b1f8-2aa643ec2ff9,true,2022 Demo Deck,2022-demo-deck,{},{},{}
 619148e7-e8c9-4648-86dc-b64947379c14,4a597814-2f03-47fc-8957-65cdb3b1d1d7,true,Fire & Shadow,fire-shadow,"{""publishers"":[""Wizards of the Coast""],""release_month"":3,""release_year"":2000}","{""expected_item_count"":187}",{}
+619e17ea-eee5-48ae-972e-b4671f53d39d,f26003c6-8779-4f08-aae7-3438781f24fd,true,The Yuggoth Contract,the-yuggoth-contract,{},{},{}
 61e5a0bc-3e38-4f2c-8cd7-4d16a9c699a6,f596fb75-b8d9-4bf9-8116-92b90cd3674d,true,Nightmare's Dawn,nightmares-dawn,{},{},{}
 62ef5ca0-f15d-45dd-8dd0-9abfde1ed638,005f010e-fe25-4f9d-9f56-f4d60f62cfd3,true,Other,other,"{""publishers"":[""Score""]}","{""expected_item_count"":32}",{}
 6392360f-ef3b-431d-b53a-0e281e7f9add,31064721-3925-4bb7-9be8-45fe1c88e4c1,true,Reflections III,reflections-iii,{},{},{}
@@ -339,6 +349,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 6529082d-5cc0-44c6-bc84-8143bb763cdc,5b5cb2fe-4f89-4ea3-8ffa-c17181431ade,true,Limited,limited,"{""publishers"":[""FASA""],""release_month"":8,""release_year"":1997}","{""expected_item_count"":352}","{""name"":""Scrye Collectible Card Game Checklist & Price Guide First Edition""}"
 658aa4c3-497f-49fd-9142-857aa4e6bb61,4a597814-2f03-47fc-8957-65cdb3b1d1d7,true,The Hidden Emperor: Episode 1,the-hidden-emperor-episode-1,"{""publishers"":[""Wizards of the Coast""],""release_month"":6,""release_year"":1998}","{""expected_item_count"":52}",{}
 65d3fc43-d6bf-4a20-bec7-5a3d45f9f7b2,431688b2-9751-4d84-8a04-98318044ba92,true,Season 2 Promo Pack,season-2-promo-pack,"{""publishers"":[""Renegade Game Studios""],""release_year"":2023,""released"":true}",{},{}
+65f1e9d7-e4cb-40f2-8135-c8bbe7f61d0b,f26003c6-8779-4f08-aae7-3438781f24fd,true,Summons of the Deep,summons-of-the-deep,{},{},{}
 66148107-3ed9-4e43-9a66-603787290bc9,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Age of Ultron,age-of-ultron,{},{},{}
 66794818-f5f6-4a53-b747-e1fbeeb5038f,1fb89b28-fb2f-4620-b352-23618d85e2bc,true,Nyxurion War,nyxurion-war,{},{},"{""name"":""Present in official card database https://play.chroniclesofarcane.com/cards""}"
 66904d33-ebd1-4a64-af19-80c2fb7da9bd,1939fb2f-6422-424c-9cf4-58b833f42c0f,true,Spawn,spawn,"{""publishers"":[""Caliber Game Systems""],""release_month"":9,""release_year"":1995}","{""expected_item_count"":190}",{}
@@ -362,6 +373,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 6a29bd3a-cd6a-46c7-8634-772103b64469,f2758b0e-2f54-4ee3-91b2-103d21e84f51,true,Phase 3,phase-3,"{""publishers"":[""Wizards of the Coast""],""release_month"":10,""release_year"":1998}","{""expected_item_count"":94}",{}
 6a4f17b8-d67a-4aca-bfdd-3c33debb2204,020e9317-117b-45fb-b281-f26d123a517e,true,Premiere,premiere,"{""publishers"":[""USPC Games""],""release_month"":11,""release_year"":1996,""released"":true}","{""expected_item_count"":354}","{""expected_item_count"":""Scrye Collectible Card Game Checklist and Prices First Edition"",""name"":""Scrye Collectible Card Game Checklist and Prices First Edition"",""release_date"":""Scrye Collectible Card Game Checklist and Prices First Edition""}"
 6a66fe26-814f-4424-9e52-1ff18776a364,2cf52bab-eccb-472d-a9b9-d47bb3f1b11d,true,Ruinsworld,ruinsworld,"{""publishers"":[""Medallion Simulations""],""release_month"":12,""release_year"":1995}","{""expected_item_count"":199}",{}
+6aa36caa-e57d-4740-b02e-dea324a8fde3,f26003c6-8779-4f08-aae7-3438781f24fd,true,The Rituals of the Order,the-rituals-of-the-order,{},{},{}
 6ac625a8-ce88-4c18-8e2b-93f5a7a1915b,593ea211-b214-41fe-bcbb-2fd86eb1216e,true,Xena: Warrior Princess,xena-warrior-princess,{},{},{}
 6b47723e-53e8-4b37-b093-5df9250a19c4,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,Earth's Scion,earths-scion,"{""publishers"":[""Renegade Game Studios""],""release_day"":25,""release_month"":5,""release_year"":2017,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
 6b7bd76d-0d25-4090-a3d0-103a65d73ec5,c34b294c-698d-4492-8996-94f051668815,true,Other,other,"{""released"":true}",{},{}
@@ -391,6 +403,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 702d1db3-1c46-417e-b68d-ece770d15742,4a597814-2f03-47fc-8957-65cdb3b1d1d7,true,Storms Over Matsu Palace,storms-over-matsu-palace,"{""publishers"":[""Wizards of the Coast""],""release_year"":2000}","{""expected_item_count"":100}",{}
 70470fd7-fd2c-45a3-9435-18c28d224690,c1604dc7-58da-4a90-b009-17c6e44017c2,true,Vengeance,vengeance,{},{},{}
 70479167-1728-4a4f-b6a3-7ee74aab460e,2ed4b324-37dd-4aff-aef9-a5c2afa0fb6c,true,Pin Club x UFO Mystery Collection,pin-club-x-ufo-mystery-collection,"{""release_month"":6,""release_year"":2022}",{},"{""name"":""metazoo.fandom.com""}"
+70680b4b-405f-4f88-88dd-1ca06c13a1f6,f26003c6-8779-4f08-aae7-3438781f24fd,true,The Dreamlands,the-dreamlands,{},{},{}
 709b4c85-0508-423b-b72a-d4ecd70390f7,2ed4b324-37dd-4aff-aef9-a5c2afa0fb6c,true,ReVive Skateboards x Nightfall,revive-skateboards-x-nightfall,"{""release_month"":5,""release_year"":2022}",{},"{""name"":""metazoo.fandom.com""}"
 70d84bcc-5a6a-4d7b-aa61-781814df4418,0547050d-132c-46cd-981e-5e159dfdcf2d,true,Trial Deck Vol. 3: Alpha Dominance,trial-deck-vol-3-alpha-dominance,{},{},"{""name"":""https://dragoborne.fandom.com/wiki/List_of_Dragoborne_Trial_Decks""}"
 70fbeb7d-c7c2-465b-8545-aa9218f2bdb9,2ed4b324-37dd-4aff-aef9-a5c2afa0fb6c,true,Cryptid Nation 1st Edition Box Toppers‏,cryptid-nation-1st-edition-box-toppers‏,"{""release_year"":2021}",{},"{""name"":""metazoo.fandom.com"",""release_date"":""https://metazoo.fandom.com/wiki/Mini_Sets""}"
@@ -464,6 +477,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 82cb8420-0131-4b01-88c6-9e8fcd775ff1,2e3db55d-0824-44dd-a3f0-8d5288175dd8,true,Throne War,throne-war,"{""publishers"":[""Z-Man Games""],""release_month"":8,""release_year"":2000}","{""expected_item_count"":80}","{""name"":""Scrye Collectible Card Game Checklist & Price Guide First Edition""}"
 8345afbf-7624-4676-ab27-df089bd024c8,b6af15d3-0e29-400f-8435-9364930fd356,true,Too Tough to Die,too-tough-to-die,{},{},{}
 83828e26-c77d-4c99-9b81-7e64bf9338d5,2ed4b324-37dd-4aff-aef9-a5c2afa0fb6c,true,ReVive Skateboards x Wilderness,revive-skateboards-x-wilderness,"{""release_month"":7,""release_year"":2022}",{},"{""name"":""metazoo.fandom.com""}"
+84146f56-d595-4604-b425-d4e5bca47a55,f26003c6-8779-4f08-aae7-3438781f24fd,true,Forgotten Lore,forgotten-lore,{},{},{}
 8467d3e4-5c58-43f5-a7cc-484e4eba2c90,5dea0077-1ce3-4809-9b73-37d8e0701e3a,true,Psi-Corps,psi-corps,"{""publishers"":[""Precedence""],""release_month"":8,""release_year"":1999}","{""expected_item_count"":196}",{}
 848a24f8-d178-4db9-bc56-b086ce1d24ec,2ed4b324-37dd-4aff-aef9-a5c2afa0fb6c,true,Dim Mak Blind T-Shirt Boxes,dim-mak-blind-t-shirt-boxes,"{""release_month"":12,""release_year"":2021}",{},"{""name"":""metazoo.fandom.com""}"
 84f8b2e6-20ad-4c07-b559-1940168fae8a,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,The Source,the-source,"{""publishers"":[""Renegade Game Studios""],""release_day"":18,""release_month"":12,""release_year"":2014,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
@@ -533,8 +547,10 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 981b092c-228a-4dad-afd2-2ad54d4c03f1,b6af15d3-0e29-400f-8435-9364930fd356,true,"New Town, New Rules","new-town,-new-rules",{},{},{}
 9823b5d2-ab96-403f-b386-4b8de621006f,b3cbaa29-164d-4de5-9b2c-9dc19c534b11,true,The Trouble With Tribbles,the-trouble-with-tribbles,{},{},{}
 987c9ae7-f626-4c66-a9f1-e55f2d5e9dde,005f010e-fe25-4f9d-9f56-f4d60f62cfd3,true,Saiyan Saga,saiyan-saga,"{""publishers"":[""Score""],""release_month"":6,""release_year"":2000}","{""expected_item_count"":250}",{}
+98d277f6-7585-48ea-8345-8f560f9608ca,f26003c6-8779-4f08-aae7-3438781f24fd,true,Seekers of Knowledge,seekers-of-knowledge,{},{},{}
 996f3a1e-e846-4e5a-87d3-949756a07f77,584f93cb-b779-4c34-a177-0f03db066512,true,First Bounty - Standard Edition,first-bounty---standard-edition,{},{},"{""name"":""Sourced from official card database at https://www.shardbugstcg.com/card-database""}"
 99a68318-03dc-4da7-8eea-3202d3220769,08a3f1c9-b324-4679-9055-0eccbf1c4dde,true,Base Set (Day Zero),base-set-(day-zero),{},{},{}
+99c4db4c-9fc7-46ab-98af-4ff9db8b8a0a,8c21e445-b248-43e1-b388-94f7d8bbdd2a,true,Trails Trading Card Game III,trails-trading-card-game-iii,"{""publishers"":[""TCG co., Ltd.""],""release_day"":25,""release_month"":8,""release_year"":2026}","{""expected_item_count"":124}","{""expected_item_count"":""https://www.tcg-corp.net/trails-tcg-product-en/trails-tcg-03-en"",""name"":""https://www.tcg-corp.net/trails-tcg-product-en/trails-tcg-03-en"",""release_date"":""https://www.tcg-corp.net/trails-tcg-product-en/trails-tcg-03-en""}"
 99e263cc-949d-415b-b747-5096f0b1ef00,f596fb75-b8d9-4bf9-8116-92b90cd3674d,true,Dream's End,dreams-end,{},{},{}
 99eb0684-2f71-4e8e-a566-2cc48f7b9125,e1c45ebc-6826-4545-bb1a-bf089d78feb5,true,Other,other,"{""publishers"":[""Heartbreaker"",""Target Games AB""]}","{""expected_item_count"":1}",{}
 9a02f3e6-4600-477f-91ea-e93e6c243993,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,The Underway,the-underway,"{""publishers"":[""Renegade Game Studios""],""release_day"":2,""release_month"":7,""release_year"":2015,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
@@ -605,6 +621,7 @@ acd5b950-8b23-40c3-b737-339bd4bf4499,31064721-3925-4bb7-9be8-45fe1c88e4c1,true,E
 ace384e0-e164-4fab-a1e8-dc8d0bff8297,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Unknown Promos,unknown-promos,{},{},{}
 ad7c087e-8381-4f7e-a8e5-9910c7df0814,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,Kala Ghoda,kala-ghoda,"{""publishers"":[""Renegade Game Studios""],""release_day"":28,""release_month"":1,""release_year"":2016,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
 ada7cbe8-1a8b-4293-80e6-0ab9bbc66980,1c2b43e4-2b30-461b-aeb9-107c8c272d27,true,The Patriarchs,the-patriarchs,{},{},{}
+adbbef26-37d4-4105-b787-7d5c9231887c,f26003c6-8779-4f08-aae7-3438781f24fd,true,Denizens of the Underworld,denizens-of-the-underworld,{},{},{}
 ade96569-c8ba-4300-85a8-41f4ed37c79c,c044c76a-d782-4870-a439-d0ca4afbe288,true,Persona,persona,"{""publishers"":[""Companion Games""],""release_month"":11,""release_year"":1996}","{""expected_item_count"":205}",{}
 aded4c61-d9d5-48bf-8754-21d6143377f9,22a59c90-e273-4dc5-95d2-307565d2a252,true,Pacific Campaign,pacific-campaign,"{""publishers"":[""Medallion Simulations""],""release_month"":12,""release_year"":1995}","{""expected_item_count"":96}",{}
 aea8798d-76c0-45e8-b9bd-1992665793fe,2c346542-0a1a-4902-87f2-5a77d60d4cf5,true,Premiere,premiere,"{""publishers"":[""Dart Flipcards""],""release_month"":7,""release_year"":2000}","{""expected_item_count"":160}",{}
@@ -618,6 +635,7 @@ b179bc92-c2e9-490b-8c86-3e37ba9995fd,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,C
 b1a10a85-50d1-4625-bd3a-482b504dace7,b6af15d3-0e29-400f-8435-9364930fd356,true,Other,other,{},{},{}
 b1c09b0d-f32e-4876-b96c-f73d95ce051f,1c2b43e4-2b30-461b-aeb9-107c8c272d27,true,Angel Wars,angel-wars,{},{},{}
 b1c39395-d920-412c-a806-e768180ded1f,c044c76a-d782-4870-a439-d0ca4afbe288,true,Primary,primary,"{""publishers"":[""Companion Games""],""release_month"":12,""release_year"":1994}","{""expected_item_count"":444}",{}
+b1fb85b9-4738-48da-83e9-f8befb946533,f26003c6-8779-4f08-aae7-3438781f24fd,true,Revelations,revelations,{},{},{}
 b20d34ea-7ea9-4245-a610-b3286ffbecb8,4a597814-2f03-47fc-8957-65cdb3b1d1d7,true,Forbidden Knowledge,forbidden-knowledge,"{""publishers"":[""Five Rings Publishing""],""release_month"":8,""release_year"":1996}","{""expected_item_count"":150}",{}
 b20e03a9-5629-416e-bad4-aac5bff66b6a,16570d5c-3811-467c-ab7c-2afaa047426f,true,Other,other,{},{},{}
 b268390b-b376-4e0e-a7d9-31480559e034,76a7f627-f2f9-47b4-9c9e-81d786ffad8d,true,The Wizards Limited,the-wizards-limited,"{""publishers"":[""Iron Crown Enterprises""],""release_month"":12,""release_year"":1995}","{""expected_item_count"":484}",{}
@@ -633,10 +651,12 @@ b3f6fa83-16a5-428f-93f8-f56b39e73f67,401633ed-404c-4812-b1f8-2aa643ec2ff9,true,S
 b3fb18e2-7c69-4fee-875d-7e4a9623300c,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Classic Legion of Doom OP,classic-legion-of-doom-op,{},{},{}
 b46adafc-370c-4f30-a580-14319b84ab3f,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Miscellaneous Promos,miscellaneous-promos,{},{},{}
 b4f04eee-7e0e-4fe5-b876-44e0d2facb0e,4a597814-2f03-47fc-8957-65cdb3b1d1d7,true,Ambition's Debt,ambitions-debt,"{""publishers"":[""Wizards of the Coast""],""release_month"":11,""release_year"":1999}","{""expected_item_count"":181}",{}
+b50787b8-05f0-49fe-9d88-75e302e7ec00,f26003c6-8779-4f08-aae7-3438781f24fd,true,The Mark of Madness,the-mark-of-madness,{},{},{}
 b583c0cf-1eac-447c-b043-b9a8a113f1b3,c1604dc7-58da-4a90-b009-17c6e44017c2,true,Survivor Series,survivor-series,{},{},{}
 b62d13ed-122b-407b-b657-97b3dcefacea,26274600-5b46-4d91-8f35-4ff8b1b9d4a0,true,Scooby-Doo!,scooby-doo!,"{""publishers"":[""Journeyman Press""],""release_month"":8,""release_year"":2000}","{""expected_item_count"":219}",{}
 b651c2d6-b6c7-4eac-a053-fbabfd6c9da4,f22bd713-2989-4642-b772-697ef12168e2,true,Seed 2: Gloamspike's Revenge,seed-2-gloamspikes-revenge,{},{},{}
 b67d6887-338f-4a03-95ca-d4ea62c8d7c8,b70c95dd-298e-4878-9eed-0eeb00ae4782,true,Equestrian Odysseys,equestrian-odysseys,{},{},{}
+b6c64250-0cf0-45f1-87ae-3b202cf4d22b,357c5598-f329-4e9b-81a2-f8eb87ce41e3,true,Forbidden Relics,forbidden-relics,{},{},{}
 b71140a6-11b7-486a-aa6e-c51ac35a4bcd,0547050d-132c-46cd-981e-5e159dfdcf2d,true,Booster Pack Vol. 1: Rally To War,booster-pack-vol-1-rally-to-war,{},{},{}
 b81d54ba-0974-4dea-b3a0-8e909957de31,593ea211-b214-41fe-bcbb-2fd86eb1216e,true,Battle Cry,battle-cry,{},{},{}
 b8936c8c-5672-43d6-92a6-66a07ea2eb6b,b65fcb03-9be4-4a48-a06d-b66a4c47de76,true,Beyond the Gates,beyond-the-gates,"{""publishers"":[""Equinox""],""released"":true}",{},{}
@@ -668,6 +688,7 @@ beca2a18-47db-470b-a658-a4dbea500eda,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,X
 c009fbe9-9a48-4c14-a52a-51f7c4f5cd22,e8536afc-77d1-4084-835b-1c8dd06b043c,true,Proteus,proteus,"{""publishers"":[""Wizards of the Coast""],""release_month"":9,""release_year"":1996}","{""expected_item_count"":154}",{}
 c0aa1a83-3c64-4541-826d-941330a6ecd5,f8284805-52a3-4a0e-b386-9fbd72492dcb,true,Other,other,"{""publishers"":[""Steve Jackson Games""]}","{""expected_item_count"":5}",{}
 c0e644c1-2e0d-408a-b0b0-e86598f63d7d,1fb89b28-fb2f-4620-b352-23618d85e2bc,true,Foundry of Existence,foundry-of-existence,{},{},"{""name"":""Present in official card database https://play.chroniclesofarcane.com/cards""}"
+c1a4376f-88b2-43a0-9f0c-6dfab0dea945,f26003c6-8779-4f08-aae7-3438781f24fd,true,The Sleeper Below,the-sleeper-below,{},{},{}
 c1b2662c-40e2-48a0-9890-520fdef70648,cd80b1d4-3b2a-4422-b264-9ab7bb1da15e,true,Chicago,chicago,"{""publishers"":[""Mayfair Games""],""release_month"":8,""release_year"":1996}","{""expected_item_count"":120}","{""name"":""Scrye Collectible Card Game Checklist & Price Guide First Edition""}"
 c1c9f725-2c9b-4926-b2e2-7e9be48ccd95,431688b2-9751-4d84-8a04-98318044ba92,true,Fang & Talon,fang-talon,"{""publishers"":[""Renegade Game Studios""],""release_year"":2024,""released"":true}",{},{}
 c1d5abc3-f8c0-4899-85fa-377cdc95d6ea,1c2b43e4-2b30-461b-aeb9-107c8c272d27,true,The Priests,the-priests,{},{},{}
@@ -747,6 +768,7 @@ d7088e55-7828-47e2-9699-68f0b91c4172,1c2b43e4-2b30-461b-aeb9-107c8c272d27,true,D
 d78ac6ca-54c8-4950-a52c-1f0ac662d655,b65fcb03-9be4-4a48-a06d-b66a4c47de76,true,Skybound,skybound,"{""publishers"":[""Equinox""]}",{},{}
 d7d7413e-17e0-461b-972a-56698b160bb1,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Uncanny Inhumans OP,uncanny-inhumans-op,{},{},{}
 d7e87479-147a-462b-b2db-02c4fb645d25,3c391c54-dc72-436d-9264-4f199ce03119,true,Set 7: Awakening,set-7-awakening,"{""publishers"":[""Panini""]}",{},"{""name"":""Set included in Jason Matz's CCG Checklist""}"
+d82025a4-5cfd-4721-b97f-66ae03622b7b,f26003c6-8779-4f08-aae7-3438781f24fd,true,The Key and the Gate,the-key-and-the-gate,{},{},{}
 d8851b95-06d0-45f3-9d4e-328a42cd63f6,80c93636-0190-4978-b913-b606ab4dc21a,true,Other,other,"{""released"":true}",{},{}
 d888bf3a-1141-4523-b82a-a6c3e1950e77,43581c1c-6d89-4999-9005-6043631950c9,true,Waterloo,waterloo,"{""publishers"":[""Columbia Games""],""release_month"":12,""release_year"":1995}","{""expected_item_count"":900}",{}
 d8906003-55b9-40b5-9b88-8ab9dcfe4537,c1604dc7-58da-4a90-b009-17c6e44017c2,true,Lethal Library,lethal-library,{},{},{}
@@ -775,6 +797,7 @@ dd9c9c3f-163b-4e9e-884b-7dc8e2bbd06d,0547050d-132c-46cd-981e-5e159dfdcf2d,true,B
 ddc0f75d-00f9-4cd5-b26b-c7ffff576588,1c2b43e4-2b30-461b-aeb9-107c8c272d27,true,Rock of Ages (2013),rock-of-ages-(2013),{},{},{}
 ddffde39-e7e8-4f2d-bdad-19f60a0f8140,b70c95dd-298e-4878-9eed-0eeb00ae4782,true,Marks in Time,marks-in-time,{},{},{}
 de253988-fadd-4f54-be9d-3e1585d94178,f31279db-1664-410d-ab37-c839514c9b8c,true,Base Set,base-set,{},{},{}
+de5248f7-7136-4437-ae94-e9568ffa2c60,f26003c6-8779-4f08-aae7-3438781f24fd,true,The Order of the Silver Twilight,the-order-of-the-silver-twilight,{},{},{}
 de5f45ce-a36f-4f24-95dc-d833aad5d999,5dea0077-1ce3-4809-9b73-37d8e0701e3a,true,The Great War,the-great-war,"{""publishers"":[""Precedence""],""release_month"":10,""release_year"":1998}","{""expected_item_count"":397}",{}
 df71b4b5-d8dd-46ad-8322-af0561529762,c044c76a-d782-4870-a439-d0ca4afbe288,true,Alpha,alpha,"{""publishers"":[""Companion Games""],""release_month"":9,""release_year"":1994}","{""expected_item_count"":89}",{}
 df89a25d-ed57-48e7-bc1a-81c40dc88209,4b0ce054-82e1-4e49-b454-c0939724f738,true,Tempest of the Gods,tempest-of-the-gods,"{""release_month"":7,""release_year"":1995}","{""expected_item_count"":269}","{""expected_item_count"":""Scrye Collectible Card Game Checklist and Prices First Edition"",""name"":""Scrye Collectible Card Game Checklist and Prices First Edition"",""release_date"":""Scrye Collectible Card Game Checklist and Prices First Edition""}"
@@ -795,6 +818,7 @@ e42a1b38-4d37-4049-afef-1812c494e38c,16570d5c-3811-467c-ab7c-2afaa047426f,true,A
 e4391f89-f417-44ff-aa60-0c41ea904d2a,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,The Zhentarim Team Pack,the-zhentarim-team-pack,{},{},{}
 e4ed04f9-68fd-42f5-88cf-3b46e38d0366,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Avengers vs. X-Men Month One OP,avengers-vs-x-men-month-one-op,{},{},{}
 e4fb1c5d-a138-4747-8432-c72de6a4aa2b,a950a309-b86c-4126-b0d3-4ca123a30f06,true,Flights of Fantasy,flights-of-fantasy,"{""publishers"":[""Destini Productions""],""release_month"":9,""release_year"":1994}",{},{}
+e50e5055-6c9f-4497-9b45-f03b59cae706,f26003c6-8779-4f08-aae7-3438781f24fd,true,Terror in Venice,terror-in-venice,{},{},{}
 e54dfc76-db92-4f8d-a1cf-cdc337d4d1cc,d8327757-6eec-4e1a-b7dc-7fb962f9b10c,true,Shattered Fates,shattered-fates,{},{},{}
 e557e95a-945b-4bd9-aa12-02f658c7e7eb,31064721-3925-4bb7-9be8-45fe1c88e4c1,true,Premiere 2 Player,premiere-2-player,{},{},{}
 e56c4149-3cb9-4b57-9fb6-090e5a5a3b3a,b70c95dd-298e-4878-9eed-0eeb00ae4782,true,GenCon Promos,gencon-promos,{},{},{}
@@ -812,6 +836,7 @@ e8067c33-bf17-4d87-90d2-c1b799a970fa,09a1f885-dd2a-46d9-a94f-696d8933a11f,true,S
 e89b2f17-6925-4956-8037-15f25485b8e5,a552dfbb-0028-49e2-aace-514468e4c13a,true,Series 1,series-1,"{""publishers"":[""Upper Deck""],""release_month"":2,""release_year"":2000}","{""expected_item_count"":128}",{}
 e928b411-cd76-4d82-b729-771b55d2b912,1c2b43e4-2b30-461b-aeb9-107c8c272d27,true,Deck H,deck-h,{},{},{}
 e954cea0-031a-44cc-af6a-a8872b6f528f,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Teen Titans OP,teen-titans-op,{},{},{}
+ea18a9e7-573a-4deb-84d9-e9d3e4a4aa2b,f26003c6-8779-4f08-aae7-3438781f24fd,true,For The Greater Good,for-the-greater-good,{},{},{}
 ea85befd-ed9b-442f-9a8f-3808893ed500,5dea0077-1ce3-4809-9b73-37d8e0701e3a,true,Premier,premier,"{""publishers"":[""Precedence""],""release_month"":11,""release_year"":1997}","{""expected_item_count"":446}","{""expected_item_count"":""Scrye Collectible Card Game Checklist & Price Guide 1st Edition"",""name"":""Scrye Collectible Card Game Checklist & Price Guide 1st Edition"",""release_date"":""Scrye Collectible Card Game Checklist & Price Guide 1st Edition""}"
 ea8d02a8-32ea-4d14-ba14-adb871d2e5f7,b43e446d-9cf1-45ff-896f-cd8b8586fe18,true,Episode 2: Secrets and Lies,episode-2-secrets-and-lies,"{""publishers"":[""Wizards of the Coast""],""release_month"":8,""release_year"":1998}","{""expected_item_count"":104}",{}
 eabe3171-040f-4d48-82b7-0438e58fe0d5,2ed4b324-37dd-4aff-aef9-a5c2afa0fb6c,true,Christmas 2020 First Edition,christmas-2020-first-edition,"{""release_month"":11,""release_year"":2020}",{},"{""name"":""https://metazoo.fandom.com/wiki/Holiday_Releases"",""release_date"":""https://metazoo.fandom.com/wiki/Holiday_Releases""}"
@@ -839,6 +864,7 @@ ef9604b8-2a22-4d99-95e7-27c751c2621b,1ea11dc0-244d-4a24-be95-3fb305c2a5dc,true,A
 efd3ef6f-81a7-4185-b3b1-cc80bbe97619,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,The Amazing Spider-Man,the-amazing-spider-man,{},{},{}
 f0486191-2e3f-4074-bda7-2c1f13f0f1bd,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,Down the White Nile,down-the-white-nile,"{""publishers"":[""Renegade Game Studios""],""release_day"":1,""release_month"":2,""release_year"":2018,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
 f09cd830-a82b-421c-aac0-53884d13e271,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,The Spaces Between,the-spaces-between,"{""publishers"":[""Renegade Game Studios""],""release_day"":14,""release_month"":8,""release_year"":2014,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
+f16c6267-2c69-40f6-a942-a51d4a0c6c73,357c5598-f329-4e9b-81a2-f8eb87ce41e3,true,Unspeakable Tales,unspeakable-tales,{},{},{}
 f1b1d948-88a8-4db9-bf6f-3cb5dbcca70d,bbcdc8c0-7385-4b2e-968c-9d034e65a94b,true,Limited Edition,limited-edition,"{""publishers"":[""Chaosium""],""release_month"":3,""release_year"":1996}","{""expected_item_count"":216}",{}
 f2184c86-e852-49cd-9089-c2fadaea034b,1fb89b28-fb2f-4620-b352-23618d85e2bc,true,Other,other,{},{},"{""name"":""Present in official card database https://play.chroniclesofarcane.com/cards""}"
 f23d96b8-ddc4-4e0c-b71e-d3bb4d390cec,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Ms. Marvel OP,ms-marvel-op,{},{},{}
@@ -863,6 +889,7 @@ f512d853-c600-4032-a53a-734142e50e93,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,B
 f58b188d-7d74-4f09-948d-2edcdadd9ad1,c044c76a-d782-4870-a439-d0ca4afbe288,true,Beta,beta,"{""publishers"":[""Companion Games""],""release_month"":10,""release_year"":1994}","{""expected_item_count"":90}",{}
 f5b7ef34-34e1-479d-9c2f-13f8255f2150,31064721-3925-4bb7-9be8-45fe1c88e4c1,true,Jabba's Palace,jabbas-palace,{},{},{}
 f6a138a2-fcde-46e3-a88f-b452ab8a1001,1c2b43e4-2b30-461b-aeb9-107c8c272d27,true,Deck E,deck-e,{},{},{}
+f70c2b16-a635-438c-aae7-7ca862308d0b,8c21e445-b248-43e1-b388-94f7d8bbdd2a,true,Trails Trading Card Game II,trails-trading-card-game-ii,"{""publishers"":[""TCG co., Ltd.""],""release_day"":25,""release_month"":3,""release_year"":2026}","{""expected_item_count"":124}","{""expected_item_count"":""https://www.tcg-corp.net/trails-tcg-product-en/trails-tcg-02-en"",""name"":""https://www.tcg-corp.net/trails-tcg-product-en/trails-tcg-02-en"",""release_date"":""https://www.tcg-corp.net/trails-tcg-product-en/trails-tcg-02-en""}"
 f77a5242-b35e-46a8-ac23-c8c9fa0f660d,b3cbaa29-164d-4de5-9b2c-9dc19c534b11,true,The Dominion,the-dominion,{},{},{}
 f7c7d454-fed9-4c0c-94ee-3af47dfaade5,de8d6592-cb2c-40c4-88e0-97bd47d70516,true,Phoenix,phoenix,"{""publishers"":[""U.S. Games Systems""],""release_month"":10,""release_year"":1995}","{""expected_item_count"":90}","{""expected_item_count"":""Scrye Collectible Card Game Checklist and Prices First Edition"",""name"":""Scrye Collectible Card Game Checklist and Prices First Edition"",""release_date"":""Scrye Collectible Card Game Checklist and Prices First Edition""}"
 f7ff030f-cd4f-4aaa-a5b2-8cf42d610136,b3cbaa29-164d-4de5-9b2c-9dc19c534b11,true,Other,other,{},{},{}
