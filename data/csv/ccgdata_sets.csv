@@ -101,6 +101,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 1f7bfc04-10fc-4d45-890a-5333388133d0,b3cbaa29-164d-4de5-9b2c-9dc19c534b11,true,Warp Pack,warp-pack,{},{},{}
 1f947e2a-a7a6-428c-a410-fff58fc2fb2b,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,The Brotherhood OP,the-brotherhood-op,{},{},{}
 1fa1ef78-2d9f-4a68-a0aa-8eb26a0308fa,b3cbaa29-164d-4de5-9b2c-9dc19c534b11,true,Armada,armada,{},{},{}
+1ff8a46e-d83f-4ab8-b21e-1077ffbb16a0,b64c5d87-00f1-421b-8ea2-0bccf6239087,true,Celestial Combatants,celestial-combatants,"{""publishers"":[""Bunky Enterprises""],""release_year"":2003}","{""expected_item_count"":38}","{""expected_item_count"":""List included in starter decks""}"
 20091b7d-728d-49fb-856b-1ae579e44e7a,31064721-3925-4bb7-9be8-45fe1c88e4c1,true,Death Star II,death-star-ii,{},{},{}
 20660a77-0983-47ab-b671-3146a322b4c5,08a3f1c9-b324-4679-9055-0eccbf1c4dde,true,Other,other,{},{},{}
 20a2433b-19dc-4a55-b438-8684192d0a9a,4917ff30-49b9-4404-81ec-08efc64b44a3,true,Looney Tunes,looney-tunes,"{""publishers"":[""Wizards of the Coast""],""release_month"":10,""release_year"":2000}","{""expected_item_count"":210}",{}
