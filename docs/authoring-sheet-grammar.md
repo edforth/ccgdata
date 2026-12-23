@@ -18,7 +18,7 @@ The valid recordtypes are:
 - itemlists 
 
 If an ODS contains one sheet, it will be processed based on it's filename.
-If an ODS contains multiple sheets, sheet names will be checked to see if they are valid names and processed accordingly. 
+If an ODS contains multiple sheets, sheet names will be checked to see if they are valid names and processed accordingly. A sheet whose name is not a valid authoring sheet name is **ignored with a warning** -- it is not processed or published. Such lookup, scratch or validation sheets are a normal part of an authoring workbook; naming them with a `val_` prefix (for example `val_set_lookup`) is recommended so their purpose is obvious, but any non-valid name is ignored. An explicitly requested `--sheet` that is not a valid name is an error.
 
 Example Authoring Sheet Names:
 
@@ -179,6 +179,38 @@ Any other values are errors.
 	- a derived column containing a JSON dictionary of information relating to the game item, that is not rooted in the physical attributes of the item. Metadata values may change or become stale naturally as a game evolves. Examples of metadata include errata, game rulings and disambiguators to distinguish unique items with the same printed name.
 - notes
 	- a derived column containing a JSON dictionary of notes, references, and details of the other data in this record.  When a key is used for notes about a specific value, the key name should match that value name. Other values for keys, and nested keys are allowed. 
+
+
+## external_ids 
+
+These records are a crosswalk between ccgdata record ids and the identifiers used by remote databases (stores, collection trackers, card databases). They are a public dataset product for consumers who want to join ccgdata data to existing tools. A namespace names a REMOTE DATABASE; it is not asset provenance or contributor identity, which stay private.
+
+The only valid first part for ; separated column names is:
+- notes 
+Any other value is an error. 
+
+- id 
+	- an authored column containing a uuid used for identifying this crosswalk row. Minted with tools/new_ids.py so it cannot collide with any other id in the project. 
+- record_type 
+	- the kind of ccgdata record being mapped: game, set, gameitem, artist or asset. 
+- record_id 
+	- the uuid of that ccgdata record. 
+- namespace 
+	- an authored short name for the remote database, documented in schema/external_sources.json. 
+- external_type 
+	- the kind of entity in the remote database (for example game, set, card, product). 
+- external_id 
+	- the identifier used by the remote database. Stored as a string: remote ids need not be uuids. 
+- basis 
+	- how the match was established (for example name+set, authored-set-name, slug-match, manual, identity). This is a claim about the match, not an evidence grade for the item's existence. 
+- status 
+	- confirmed, proposed or excluded. Consumers should filter on this. 
+- url 
+	- an optional link to the remote record. May be blank. 
+- notes 
+	- a derived column containing a JSON dictionary of notes and references about this mapping. 
+
+The natural key is (namespace, external_type, external_id, record_type, record_id); it must be unique. One ccgdata record may map to several external ids, and one external id may map to several ccgdata records, but each such pair appears once. Only confirmed matches should be published by default. Adding a new remote database means adding rows here, not changing the identity of any ccgdata record.
 
 
 
