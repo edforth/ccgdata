@@ -23,6 +23,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 07bfe7a8-4145-4fc2-9a2c-300c2a5b2573,2a9bc512-584c-4798-ae72-e15e25cdbd8a,true,Last Hallow's Eve,last-hallows-eve,"{""publishers"":[""Wizards of the Coast""]}",{},{}
 081ba3ec-246d-4de6-8b5e-73c0b0981084,4a597814-2f03-47fc-8957-65cdb3b1d1d7,true,Pearl Edition,pearl-edition,"{""publishers"":[""Wizards of the Coast""],""release_year"":1999}","{""expected_item_count"":365}",{}
 087ed6b3-ff85-425e-8786-9a91a6ae8586,0146d641-3308-4337-a177-85151cf7ed5e,true,Four Horsemen,four-horsemen,"{""publishers"":[""Thunder Castle Games""],""release_month"":3,""release_year"":1999}","{""expected_item_count"":105}",{}
+08aa3d21-ed3f-49ca-b8ce-e0f82015a4e6,4c901887-7da0-4ad3-b68c-6d07e28fbab4,true,Fleurs,fleurs,"{""publishers"":[""Double Combo Games""]}",{},{}
 0907fb60-4962-4ce6-afc4-0115ab02ce98,b3cbaa29-164d-4de5-9b2c-9dc19c534b11,true,Deep Space Nine,deep-space-nine,{},{},{}
 092c502f-9bb0-433d-816b-70d5c3290b82,09a1f885-dd2a-46d9-a94f-696d8933a11f,true,Set #5:Artifacts,set-#5artifacts,"{""release_month"":5,""release_year"":1995}",{},"{""name"":""Scrye Collectible Card Game Checklist & Price Guide First Edition""}"
 0952b753-1112-4a31-9d90-6084e4dd37cd,b9716c0c-8c94-4fee-aa69-370dc3c3b7b8,true,Episode 7,episode-7,"{""publishers"":[""Wizards of the Coast""],""release_month"":9,""release_year"":1998}","{""expected_item_count"":52}",{}
@@ -145,6 +146,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 2af6fa39-a0a6-4e2c-afa5-b224a5b15240,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Avengers vs X-Men Month Five OP,avengers-vs-x-men-month-five-op,{},{},{}
 2aff532f-86e6-4424-932e-da7e57bd4a3c,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,Crimson Dust,crimson-dust,"{""publishers"":[""Renegade Game Studios""],""release_day"":17,""release_month"":8,""release_year"":2017,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
 2b09173d-1d4d-41f8-a6fb-72a0f4f13446,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Harley Quinn Team Pack,harley-quinn-team-pack,{},{},{}
+2b201ac9-1bd1-4223-bcb6-db8ae0c779a3,5b5cb2fe-4f89-4ea3-8ffa-c17181431ade,true,Edge Zone,edge-zone,"{""publishers"":[""Catalyst Game Labs""],""release_year"":2022}",{},{}
 2ba4fd58-50c7-4d91-be03-eac56d8b00f6,724ac9f6-f6ca-41b2-89b5-517d8552fa7f,true,IQ,iq,"{""publishers"":[""Fleer/Skybox""],""release_month"":2,""release_year"":1997}","{""expected_item_count"":279}",{}
 2baa0e9b-18d1-4635-b949-0a0d20d9732f,14f14a03-4602-4808-8c78-3c62c2e76457,true,Dark Tournament,dark-tournament,{},{},"{""name"":""Sourced from cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
 2bdbb5f9-2509-4e6c-b469-77865cd5cdc0,724ac9f6-f6ca-41b2-89b5-517d8552fa7f,true,Power Surge,power-surge,"{""publishers"":[""Fleer/Skybox""],""release_month"":1,""release_year"":1996}","{""expected_item_count"":269}",{}
@@ -225,6 +227,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 3e5ef72d-b5c7-4a2d-9cc5-d403ffa1e896,ade5ae8e-0f1a-4b9a-9dbe-663c74a42d42,true,Other,other,{},{},"{""name"":""Scrye Collectible Card Game Checklist and Prices First Edition""}"
 3e7cec17-33a5-4b73-adfb-e37602eba666,b65fcb03-9be4-4a48-a06d-b66a4c47de76,true,Trial by Frost,trial-by-frost,"{""publishers"":[""Equinox""]}",{},{}
 3eb6290f-9a55-4e3a-9e1b-b5bc1ac25bf9,724ac9f6-f6ca-41b2-89b5-517d8552fa7f,true,X-Men,x-men,"{""publishers"":[""Fleer/Skybox""],""release_month"":12,""release_year"":1998}","{""expected_item_count"":217}",{}
+3ef82b01-60f5-4598-bfc0-431601d50917,4c901887-7da0-4ad3-b68c-6d07e28fbab4,true,Phase,phase,"{""publishers"":[""Double Combo Games""]}",{},{}
 3f8b3e9c-83d4-4667-83f9-1907691bc237,31064721-3925-4bb7-9be8-45fe1c88e4c1,true,Cloud City,cloud-city,{},{},{}
 3fb800b8-81bc-40e9-b23c-d9f40471465b,ade5ae8e-0f1a-4b9a-9dbe-663c74a42d42,true,Yellow Edition,yellow-edition,{},{},"{""name"":""Scrye Collectible Card Game Checklist and Prices First Edition""}"
 3ff2103b-c3bc-48be-84af-a8b54762b0b6,69df83c4-d2e5-4ab6-96cd-70f0d85092da,true,Other,other,"{""publishers"":[""WildStorm""]}",{},{}
@@ -422,6 +425,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 74e1d481-30e4-46f0-aa09-e19c0dfbfc05,b3cbaa29-164d-4de5-9b2c-9dc19c534b11,true,Premiere Unlimited 95,premiere-unlimited-95,{},{},{}
 74eb0287-3f7e-43bc-a204-c010f1e46a15,cd80b1d4-3b2a-4422-b264-9ab7bb1da15e,true,Other,other,"{""publishers"":[""Mayfair Games""]}","{""expected_item_count"":110}","{""name"":""Scrye Collectible Card Game Checklist & Price Guide First Edition""}"
 75697cc7-27b2-4fa6-b8ed-db9cec3ec921,86e841c5-9fe5-49bc-9dcb-4a26a5850a42,true,Killer Instinct,killer-instinct,"{""publishers"":[""Topps""],""release_month"":6,""release_year"":1996}","{""expected_item_count"":342}",{}
+75e9afdd-d37f-4211-a1ce-835aafb980f9,4c901887-7da0-4ad3-b68c-6d07e28fbab4,true,Base Set,base-set,"{""publishers"":[""Double Combo Games""]}",{},{}
 7675b60b-8876-4064-9044-d3d413fb553a,4a597814-2f03-47fc-8957-65cdb3b1d1d7,true,The Siege of Sleeping Mountain,the-siege-of-sleeping-mountain,"{""publishers"":[""Wizards of the Coast""],""release_month"":6,""release_year"":1999}","{""expected_item_count"":100}",{}
 769343cf-b371-41ae-8075-483b71cae970,dff30fc3-533f-4b1e-8a09-9d465cd810c8,true,Children of the Dragon,children-of-the-dragon,"{""publishers"":[""Precedence""],""release_month"":1,""release_year"":2001}","{""expected_item_count"":154}","{""expected_item_count"":""Scrye Collectible Card Game Checklist and Prices First Edition"",""name"":""Scrye Collectible Card Game Checklist and Prices First Edition"",""release_date"":""Scrye Collectible Card Game Checklist and Prices First Edition""}"
 76e5d614-f240-4f98-bfb0-33ca9b68f0a0,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,WWE Dice Masters: Campaign Box,wwe-dice-masters-campaign-box,{},{},{}
@@ -506,6 +510,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 8a80b908-823d-46a7-a526-7c947e863393,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,Reign and Reverie,reign-and-reverie,"{""publishers"":[""Renegade Game Studios""],""release_day"":28,""release_month"":6,""release_year"":2018,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
 8a90ed76-efc0-4a11-be46-131994554e24,7409becf-a53a-40e4-8f3f-b76880d8401c,true,Enter the Realm,enter-the-realm,"{""release_day"":28,""release_month"":6,""release_year"":2018,""released"":true}",{},{}
 8b28d3a8-1b92-4491-bd8a-3ca4772ebc23,e749d30a-1d4c-47d1-95a6-f05bde80467f,true,Topps Attax 2011,topps-attax-2011,"{""publishers"":[""Topps""],""released"":true}",{},{}
+8b540754-4a59-4fa2-a86e-b28cdaad7a55,4c901887-7da0-4ad3-b68c-6d07e28fbab4,true,Soleil,soleil,"{""publishers"":[""Double Combo Games""]}",{},{}
 8b6c4a34-3fb3-4839-a88e-dec147728aa4,2ed4b324-37dd-4aff-aef9-a5c2afa0fb6c,true,ReVive Skateboards x Cryptid Nation,revive-skateboards-x-cryptid-nation,"{""release_month"":4,""release_year"":2022}",{},"{""name"":""metazoo.fandom.com""}"
 8bddb1d1-89a8-4b38-b556-d16ce6b1bd38,2ed4b324-37dd-4aff-aef9-a5c2afa0fb6c,true,Cryptid Nation 2nd Edition,cryptid-nation-2nd-edition,{},{},{}
 8becc047-8bc9-498b-9011-4c18228f35c0,4a597814-2f03-47fc-8957-65cdb3b1d1d7,true,Emerald Edition,emerald-edition,"{""publishers"":[""Five Rings Publishing""],""release_month"":6,""release_year"":1996}","{""expected_item_count"":312}",{}
@@ -529,6 +534,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 912be8be-0033-4d7b-85e2-a2ea723fb67e,b6af15d3-0e29-400f-8435-9364930fd356,true,The Curtain Rises,the-curtain-rises,{},{},{}
 9157c5ff-6e52-464d-9456-84415573355b,c044c76a-d782-4870-a439-d0ca4afbe288,true,Invaders,invaders,"{""publishers"":[""Companion Games""],""release_month"":1,""release_year"":1997}","{""expected_item_count"":246}",{}
 91dbdb36-52ae-4ab0-a24b-5ff21f4f21d2,431688b2-9751-4d84-8a04-98318044ba92,true,Blood & Alchemy,blood-alchemy,"{""publishers"":[""Renegade Game Studios""],""release_year"":2021,""released"":true}",{},{}
+92321029-9d3e-48eb-a9c1-ef34ac80147c,4c901887-7da0-4ad3-b68c-6d07e28fbab4,true,Electrique,electrique,"{""publishers"":[""Double Combo Games""]}",{},{}
 926e6153-7ff0-4e0e-aa61-4bf8f22511b3,b70c95dd-298e-4878-9eed-0eeb00ae4782,true,The Crystal Games,the-crystal-games,{},{},{}
 932a0a75-8e4d-48ae-8444-c91f67aa1999,2ed4b324-37dd-4aff-aef9-a5c2afa0fb6c,true,NYCC 2023 Kuromi Plush Promos,nycc-2023-kuromi-plush-promos,"{""release_month"":10,""release_year"":2023}",{},"{""name"":""metazoo.fandom.com""}"
 932cef04-5366-4297-9f27-34a88adc0714,1ea11dc0-244d-4a24-be95-3fb305c2a5dc,true,Mechwarrior,mechwarrior,"{""publishers"":[""Wizards of the Coast""],""release_month"":8,""release_year"":1997}","{""expected_item_count"":108}",{}
@@ -749,6 +755,7 @@ d2518f2d-b220-405a-b90a-756b62354036,b6af15d3-0e29-400f-8435-9364930fd356,true,H
 d26a0e42-aaf9-401a-a6ce-9e55314dab59,f22bd713-2989-4642-b772-697ef12168e2,true,1st Edition,1st-edition,{},{},{}
 d2c6f237-63f5-4240-b017-5908c1943324,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,Opening Moves,opening-moves,"{""publishers"":[""Renegade Game Studios""],""release_day"":27,""release_month"":9,""release_year"":2013,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
 d32e7695-fc39-4334-bba2-141ef7e9cc85,b9716c0c-8c94-4fee-aa69-370dc3c3b7b8,true,Episode 3,episode-3,"{""publishers"":[""Wizards of the Coast""],""release_month"":5,""release_year"":1998}","{""expected_item_count"":52}",{}
+d380acbf-a291-4b84-b3c1-1020518eea76,4c901887-7da0-4ad3-b68c-6d07e28fbab4,true,Glace,glace,"{""publishers"":[""Double Combo Games""]}",{},{}
 d3c1c886-5d16-4575-b463-2470fcbe3cf6,95788445-73fc-43fa-af32-8a714a4154f6,true,Banemaster,banemaster,"{""publishers"":[""Tiger Ltd.""],""release_month"":8,""release_year"":1995}",{},{}
 d4039eda-661c-4085-8257-fb531ec61436,d8327757-6eec-4e1a-b7dc-7fb962f9b10c,true,Call of the Crystals,call-of-the-crystals,{},{},{}
 d40f94d5-402f-4068-bc62-455bab744529,b6af15d3-0e29-400f-8435-9364930fd356,true,Ghost Town,ghost-town,{},{},{}
@@ -889,6 +896,7 @@ f50cf14b-82f1-4dca-84d3-6c27e1b2d5b5,09a1f885-dd2a-46d9-a94f-696d8933a11f,true,S
 f512d853-c600-4032-a53a-734142e50e93,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Battle for Ultramar Campaign Box,battle-for-ultramar-campaign-box,{},{},{}
 f58b188d-7d74-4f09-948d-2edcdadd9ad1,c044c76a-d782-4870-a439-d0ca4afbe288,true,Beta,beta,"{""publishers"":[""Companion Games""],""release_month"":10,""release_year"":1994}","{""expected_item_count"":90}",{}
 f5b7ef34-34e1-479d-9c2f-13f8255f2150,31064721-3925-4bb7-9be8-45fe1c88e4c1,true,Jabba's Palace,jabbas-palace,{},{},{}
+f6532e39-b25e-41bf-9da7-eb6ee82ca878,4c901887-7da0-4ad3-b68c-6d07e28fbab4,true,Sable,sable,"{""publishers"":[""Double Combo Games""]}",{},{}
 f6a138a2-fcde-46e3-a88f-b452ab8a1001,1c2b43e4-2b30-461b-aeb9-107c8c272d27,true,Deck E,deck-e,{},{},{}
 f70c2b16-a635-438c-aae7-7ca862308d0b,8c21e445-b248-43e1-b388-94f7d8bbdd2a,true,Trails Trading Card Game II,trails-trading-card-game-ii,"{""publishers"":[""TCG co., Ltd.""],""release_day"":25,""release_month"":3,""release_year"":2026}","{""expected_item_count"":124}","{""expected_item_count"":""https://www.tcg-corp.net/trails-tcg-product-en/trails-tcg-02-en"",""name"":""https://www.tcg-corp.net/trails-tcg-product-en/trails-tcg-02-en"",""release_date"":""https://www.tcg-corp.net/trails-tcg-product-en/trails-tcg-02-en""}"
 f77a5242-b35e-46a8-ac23-c8c9fa0f660d,b3cbaa29-164d-4de5-9b2c-9dc19c534b11,true,The Dominion,the-dominion,{},{},{}
