@@ -133,6 +133,8 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 2766cb9a-42d8-49a8-8458-03f75f937499,31064721-3925-4bb7-9be8-45fe1c88e4c1,true,Hoth Limited,hoth-limited,{},{},{}
 2790d9c4-bd3e-4f2f-9a9c-3c06b4d62c95,0e1d5f32-72bd-48f3-93d4-0b2070d2db80,true,Last Crusade,last-crusade,{},{},{}
 27b34a69-c510-45f1-9b8d-523db37ba671,017cb0cd-aeb7-4c0b-941d-4f48d13f8145,true,Beta,beta,{},{},{}
+28308da7-5e25-45b6-b195-02e28bc21cd1,1c340126-ba4b-4751-a0c7-b018bd7ff00b,true,Wicked Prophecy,wicked-prophecy,{},{},{}
+2869e7e7-8c7e-469a-b770-0640b8687a8c,1c340126-ba4b-4751-a0c7-b018bd7ff00b,true,Genesis,genesis,{},{},{}
 28714289-83fb-4e66-91b5-3ab239b87737,75228c6a-3989-4ec3-9b63-3c9cb5cb0fde,true,Season 1,season-1,"{""publishers"":[""Steve Jackson Games""],""release_month"":2,""release_year"":2018}",{},"{""release_date"":""Release date sourced from official website: https://munchkinccg.sjgames.com/products/season1/""}"
 28f4224b-954b-424a-9ae2-21012bafb9fe,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Batman TAS Villains OP,batman-tas-villains-op,{},{},{}
 29b92b4d-8d43-472d-b024-51dde019eeb8,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,Escalation,escalation,"{""publishers"":[""Renegade Game Studios""],""release_day"":1,""release_month"":10,""release_year"":2016,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
@@ -813,6 +815,7 @@ dfe8b7a1-f3b3-4b5b-b874-1bfe7c027cea,ade5ae8e-0f1a-4b9a-9dbe-663c74a42d42,true,S
 e006b241-6435-47f7-a5aa-d35a9c3a9f11,2ed4b324-37dd-4aff-aef9-a5c2afa0fb6c,true,Pin Club x Wilderness Mystery Collection,pin-club-x-wilderness-mystery-collection,"{""release_month"":4,""release_year"":2022}",{},"{""name"":""metazoo.fandom.com""}"
 e07503d4-e062-434d-b3ea-f0add5746736,f22bd713-2989-4642-b772-697ef12168e2,true,Holy Heist,holy-heist,{},{},{}
 e075ff2c-4e9b-4036-a09d-463292921c61,c044c76a-d782-4870-a439-d0ca4afbe288,true,Piracy,piracy,"{""publishers"":[""Companion Games""],""release_month"":3,""release_year"":1996}","{""expected_item_count"":205}",{}
+e0b44ff2-aa68-4c03-9faf-fb7e699a04ca,e365dd7b-f59d-4b7a-9872-cb61226d8977,true,Monster Tykes,monster-tykes,{},{},{}
 e0c4c147-7a40-4761-9237-0bc4086ccdca,49e2a512-e20e-4b54-a08f-ceff84269ad0,true,Warlords,warlords,"{""publishers"":[""Iron Crown Enterprises""],""release_month"":9,""release_year"":1997}","{""expected_item_count"":255}","{""expected_item_count"":""Scrye Collectible Card Game Checklist and Prices First Edition"",""name"":""Scrye Collectible Card Game Checklist and Prices First Edition"",""release_date"":""Scrye Collectible Card Game Checklist and Prices First Edition""}"
 e111f977-3b3b-4ae6-9fb8-b71e477e7d84,1c2b43e4-2b30-461b-aeb9-107c8c272d27,true,The Disciples,the-disciples,{},{},{}
 e1355773-a678-4780-9763-a6a2d684b160,5941f6a3-bb8a-476d-9058-45647fa56caa,true,Bull Run 2nd Edition,bull-run-2nd-edition,"{""publishers"":[""Columbia Games""],""release_month"":3,""release_year"":1995}","{""expected_item_count"":200}",{}
