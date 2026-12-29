@@ -255,6 +255,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 4529d075-eb5a-4382-9eba-e8dda34a6eb0,6af2d951-131d-4cc0-9498-aad2d2af5b3c,true,Blood Wars,blood-wars,"{""publishers"":[""TSR""],""release_month"":3,""release_year"":1995}","{""expected_item_count"":300}",{}
 458b7d4a-7f62-4ec1-b59c-0be2ce9443ce,c1604dc7-58da-4a90-b009-17c6e44017c2,true,No Way Out,no-way-out,{},{},{}
 459cc961-db5e-477a-882d-63c8ea393b2b,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,Station One,station-one,"{""publishers"":[""Renegade Game Studios""],""release_day"":23,""release_month"":3,""release_year"":2017,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
+4682bd8e-8618-47a4-b1bc-2b9ac3b9501f,41cc2d34-f6c1-4223-8185-6f6a89d4dafc,true,Robotech Masters,robotech-masters,{},{},{}
 46ca9cfd-44e6-440a-a82b-e99d329aa85c,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,Council of the Crest,council-of-the-crest,"{""publishers"":[""Renegade Game Studios""],""release_day"":1,""release_month"":3,""release_year"":2018,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
 46e6be4f-23db-48dd-a57d-9e6d94b53e0c,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Rainbow Draft Weekend 6,rainbow-draft-weekend-6,{},{},{}
 4788e42f-d49c-4a25-97c8-0507493e74cf,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Battle for Faerûn,battle-for-faerûn,{},{},{}
@@ -500,6 +501,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 877b443a-ec41-42d6-ac66-8bc396599c1c,31064721-3925-4bb7-9be8-45fe1c88e4c1,true,Rebel Leader Cards,rebel-leader-cards,{},{},{}
 8787e518-207a-4014-9f09-eb854f7dbcb7,1c2b43e4-2b30-461b-aeb9-107c8c272d27,true,Thesaurus Ex Preteritus,thesaurus-ex-preteritus,{},{},{}
 8797cf03-d6b0-490e-84ba-a1d2f934beff,d25eb25b-dfa0-4ef0-ad1e-d9396730114e,true,Necropolis Park,necropolis-park,"{""publishers"":[""Friedlander Publishing Group""],""release_month"":8,""release_year"":1996}","{""expected_item_count"":103}",{}
+87f6de16-ffab-4584-9bbb-326c8f41a860,41cc2d34-f6c1-4223-8185-6f6a89d4dafc,true,Other,other,{},{},{}
 88ad33b1-e64f-4039-9d45-7408cfe4ea0b,1ea11dc0-244d-4a24-be95-3fb305c2a5dc,true,Commander's Edition,commanders-edition,"{""publishers"":[""Wizards of the Coast""],""release_month"":8,""release_year"":1998}","{""expected_item_count"":343}",{}
 891c6425-a6ea-4918-844c-b79dcf17f0a9,c044c76a-d782-4870-a439-d0ca4afbe288,true,Other,other,"{""publishers"":[""Companion Games""]}","{""expected_item_count"":353}",{}
 896f9055-47f8-4680-ac83-ba5a817ed97d,5dbbfbcf-8399-4c3a-aa1e-f0f9e2a810b0,true,The Regency Wars,the-regency-wars,"{""release_month"":8,""release_year"":1995}",{},"{""name"":""Scrye Collectible Card Game Checklist & Price Guide First Edition""}"
@@ -625,6 +627,7 @@ a9770ade-1b98-4e46-8555-2d98446b0c1f,d25eb25b-dfa0-4ef0-ad1e-d9396730114e,true,D
 a9a3dcc3-e336-4252-bcf0-d6f5d9a7965f,b6af15d3-0e29-400f-8435-9364930fd356,true,Welcome to Deadwood,welcome-to-deadwood,{},{},{}
 aa9282fa-c6b7-463a-9216-f6a6211a726e,0146d641-3308-4337-a177-85151cf7ed5e,true,The Methos Collection,the-methos-collection,"{""publishers"":[""Thunder Castle Games""]}","{""expected_item_count"":50}",{}
 ab825020-41dc-44b3-9b03-ca5f2f00dc94,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Spider-man Maximum Carnage,spider-man-maximum-carnage,{},{},{}
+ac78b049-f4e8-4020-8dd3-e4fb19a215b9,41cc2d34-f6c1-4223-8185-6f6a89d4dafc,true,Demo Deck,demo-deck,{},{},{}
 acc717b2-40e0-40d2-b556-4a08635c3109,1cf78374-ebc9-4a10-a8ef-22a9a2372e34,true,Alien Resurrection,alien-resurrection,"{""publishers"":[""HarperPrism""],""release_month"":3,""release_year"":1999}","{""expected_item_count"":116}","{""expected_item_count"":""Scrye Collectible Card Game Checklist & Price Guide 1st Edition"",""name"":""Scrye Collectible Card Game Checklist & Price Guide 1st Edition"",""release_date"":""Scrye Collectible Card Game Checklist & Price Guide 1st Edition""}"
 acd5b950-8b23-40c3-b737-339bd4bf4499,31064721-3925-4bb7-9be8-45fe1c88e4c1,true,Enhanced Premiere,enhanced-premiere,{},{},{}
 ace384e0-e164-4fab-a1e8-dc8d0bff8297,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Unknown Promos,unknown-promos,{},{},{}
@@ -724,6 +727,7 @@ c6c58514-805a-4ce3-8765-dec0d0e93a4e,1c2b43e4-2b30-461b-aeb9-107c8c272d27,true,A
 c6e6209d-7901-45a6-81de-c52d57bfa66e,b3cbaa29-164d-4de5-9b2c-9dc19c534b11,true,First Contact,first-contact,{},{},{}
 c755f355-0b33-461f-9023-27e66cdf785f,f22bd713-2989-4642-b772-697ef12168e2,true,Promos: Micromajig,promos-micromajig,{},{},{}
 c7cd53fe-bd6e-4194-901a-dbaf2e3a2b8c,2ed4b324-37dd-4aff-aef9-a5c2afa0fb6c,true,Pin Club x Seance Mystery Collection,pin-club-x-seance-mystery-collection,"{""release_month"":11,""release_year"":2022}",{},"{""name"":""metazoo.fandom.com""}"
+c832ee52-00f1-4cc5-990c-5670cc127515,41cc2d34-f6c1-4223-8185-6f6a89d4dafc,true,Macross Saga,macross-saga,{},{},{}
 c871304a-284e-459e-8291-64f91176c510,c1604dc7-58da-4a90-b009-17c6e44017c2,true,Premiere,premiere,{},{},{}
 c9212761-3f18-43f7-bc27-f2e84f34685a,1cf78374-ebc9-4a10-a8ef-22a9a2372e34,true,Aliens Predator,aliens-predator,"{""publishers"":[""HarperPrism""],""release_month"":8,""release_year"":1997}","{""expected_item_count"":363}","{""expected_item_count"":""Scrye Collectible Card Game Checklist & Price Guide 1st Edition"",""release_date"":""Scrye Collectible Card Game Checklist & Price Guide 1st Edition""}"
 c93dfcbf-0426-4c0f-ad70-b927ea1720a9,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Mystics Team Pack,mystics-team-pack,{},{},{}
@@ -798,6 +802,7 @@ db8d678f-f27f-46f9-8a67-1d41188f0149,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,M
 dbb18b95-b9ea-456c-b57d-30a8af566fdf,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,First Contact,first-contact,"{""publishers"":[""Renegade Game Studios""],""release_day"":15,""release_month"":9,""release_year"":2014,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
 dbc6b28e-3bfc-452c-bb22-10a93d91cfcb,2ed4b324-37dd-4aff-aef9-a5c2afa0fb6c,true,Steve Aoki’s HiROQUEST: GENESIS,steve-aoki’s-hiroquest-genesis,"{""release_month"":6,""release_year"":2022}",{},"{""name"":""metazoo.fandom.com""}"
 dc796aa7-f3d0-46a1-95c2-6977b5629246,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,DC Bombshells OP,dc-bombshells-op,{},{},{}
+dd08a77b-04fc-41e5-a553-11301f9fca04,41cc2d34-f6c1-4223-8185-6f6a89d4dafc,true,New Generation,new-generation,{},{},{}
 dd7cac3f-ec61-49fa-9121-53f2cd0326f0,4a597814-2f03-47fc-8957-65cdb3b1d1d7,true,Heroes of Rokugan,heroes-of-rokugan,{},"{""expected_item_count"":27}",{}
 dd7f2015-a37e-47a6-ab0b-89c1ccb2c231,c1604dc7-58da-4a90-b009-17c6e44017c2,true,Great American Bash,great-american-bash,{},{},{}
 dd91d18f-4577-4f21-a6b1-6894a228dc98,ddd28a06-d746-4538-a677-12ecad445c8f,true,Unlimited,unlimited,"{""publishers"":[""Heartbreaker Hobbies"",""Target Games AB""],""release_month"":3,""release_year"":1995}","{""expected_item_count"":345}",{}
