@@ -156,6 +156,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 2c4ea4a1-c531-4a2f-a975-74ef6392fc02,31064721-3925-4bb7-9be8-45fe1c88e4c1,true,Enhanced Cloud City,enhanced-cloud-city,{},{},{}
 2cbb54b8-fc1f-485e-9a18-84a715920cd3,b3cbaa29-164d-4de5-9b2c-9dc19c534b11,true,Premiere Limited,premiere-limited,{},{},{}
 2ce66f3c-95a3-4ebf-992d-c81fa429ed03,af9f24c8-6e99-4693-bcf1-c27fc6248da3,true,Battlelords,battlelords,"{""publishers"":[""New Millennium""],""release_month"":8,""release_year"":1995}","{""expected_item_count"":335}",{}
+2cf962ed-b5bb-46a3-aff1-e145741ee120,c5617c78-ea41-445f-a4f7-9db81134d86c,true,Other,other,{},{},"{""name"":""Jason Matz’s CCG Checklist""}"
 2d1878fc-b146-442f-98f6-5c00c18b55dc,0df220b8-06fa-4c64-bd37-c38fccca8c6f,true,Other,other,{},{},{}
 2d694407-43e3-4ce1-b0e0-8e6d879304d3,b70c95dd-298e-4878-9eed-0eeb00ae4782,true,Canterlot Nights,canterlot-nights,{},{},{}
 2dabc1e6-1ea3-449f-8f02-3aeb126ab81d,09a1f885-dd2a-46d9-a94f-696d8933a11f,true,Fourth Edition,fourth-edition,"{""release_month"":7,""release_year"":1996}",{},"{""name"":""Scrye Collectible Card Game Checklist & Price Guide First Edition""}"
@@ -261,6 +262,7 @@ id,game_id,extant,name,set_slug,attributes,metadata,notes
 4788e42f-d49c-4a25-97c8-0507493e74cf,e2ac8b3e-8436-44ec-b6c1-b30e215e595c,true,Battle for Faerûn,battle-for-faerûn,{},{},{}
 47d3e7bb-bdd8-4cb9-b33c-adfea5eb84b1,3c391c54-dc72-436d-9264-4f199ce03119,true,Set 5: Perfection,set-5-perfection,"{""publishers"":[""Panini""]}",{},"{""name"":""Set included in Jason Matz's CCG Checklist""}"
 47eec7d6-f666-493e-8562-e418cdae3035,2e3db55d-0824-44dd-a3f0-8d5288175dd8,true,Standard,standard,"{""publishers"":[""Daedalus""],""release_month"":10,""release_year"":1995}","{""expected_item_count"":323}","{""name"":""Scrye Collectible Card Game Checklist & Price Guide First Edition""}"
+47fd7e45-e973-4968-840d-d8b1e0a53cea,c5617c78-ea41-445f-a4f7-9db81134d86c,true,Master of Elements,master-of-elements,"{""released"":true}",{},"{""name"":""Jason Matz’s CCG Checklist""}"
 480f5e25-75d2-42bd-83fb-7fdca74c6251,3ce1d5c4-7896-4ae0-95f6-144f1b2f6f56,true,Blood and Water,blood-and-water,"{""publishers"":[""Renegade Game Studios""],""release_day"":22,""release_month"":6,""release_year"":2017,""released"":true}",{},"{""name"":""set name per cardgamecollector.com"",""release_date"":""release date per cardgamecollector.com""}"
 484a8878-3346-419b-85bc-24f1f304064f,0146d641-3308-4337-a177-85151cf7ed5e,true,Arms & Tactics,arms-tactics,"{""publishers"":[""Thunder Castle Games""],""release_month"":11,""release_year"":1998}","{""expected_item_count"":219}",{}
 48c75985-f04e-404d-b49a-e4900d4af14b,c1604dc7-58da-4a90-b009-17c6e44017c2,true,Prize Cards,prize-cards,{},{},{}
